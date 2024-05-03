@@ -9,7 +9,7 @@ Having a plugin to handle edge cases consistently sounds like a good idea.
 
 - Prefer pink hydras for simplicity.
 - Catchy keymaps: venn boxmove, venn linemove
-- Dependency mini.move
+- Dependency [mini.move](https://github.com/echasnovski/mini.move)
 - [Block movements upstream issue](https://github.com/echasnovski/mini.nvim/issues/838)
 
 #### Recommended setup
