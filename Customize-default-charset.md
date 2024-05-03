@@ -1,4 +1,4 @@
-In venn.nvim, it is also possible to draw pure ASCII diagram that look like this:
+In venn.nvim, it is also possible to draw pure ASCII diagrams such as this:
 
 ```
                                   
