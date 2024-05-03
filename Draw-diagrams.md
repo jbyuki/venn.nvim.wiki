@@ -1,8 +1,8 @@
 ### Why venn with hydra?
 
 venn.nvim offers ascii and utf diagram drawing via virtual edit.
-Virtual edit (:h virtualedit) offers positioning the cursor anywhere, which is
-convenient together with virtual replace (:h gR) to write text, drawing or
+Virtual edit (`:h virtualedit`) offers positioning the cursor anywhere, which is
+convenient together with virtual replace (`:h gR`) to write text, drawing or
 moving selections.
 Draw actions ought to be fast, meaning 1 key-press, but there are many options:
 - 4 basic directions (hjkl)
